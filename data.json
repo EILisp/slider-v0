@@ -1,0 +1,118 @@
+{
+  "scuters": [
+    {
+      "name": "honda giorno",
+      "description": "info",
+      "link": "",
+      "image": "https://via.placeholder.com/300x200?text=Scuter+1",
+      "articul": "0001",
+      "old_price": "15000",
+      "new_price": "13000"
+    },
+    {
+      "name": "yamaha nmax",
+      "description": "info",
+      "link": "",
+      "image": "https://via.placeholder.com/300x200?text=Scuter+2",
+      "articul": "0002",
+      "old_price": "18000",
+      "new_price": "16000"
+    },
+    {
+      "name": "vespa lx",
+      "description": "info",
+      "link": "",
+      "image": "https://via.placeholder.com/300x200?text=Scuter+3",
+      "articul": "0003",
+      "old_price": "20000",
+      "new_price": "18000"
+    }
+  ],
+  "maxiscuters": [
+    {
+      "name": "bmw c evolution",
+      "description": "info",
+      "link": "",
+      "image": "https://via.placeholder.com/300x200?text=Maxi+1",
+      "articul": "0011",
+      "old_price": "40000",
+      "new_price": "38000"
+    },
+    {
+      "name": "ninja 400",
+      "description": "info",
+      "link": "",
+      "image": "https://via.placeholder.com/300x200?text=Maxi+2",
+      "articul": "0012",
+      "old_price": "45000",
+      "new_price": "42000"
+    },
+    {
+      "name": "honda forza",
+      "description": "info",
+      "link": "",
+      "image": "https://via.placeholder.com/300x200?text=Maxi+3",
+      "articul": "0013",
+      "old_price": "50000",
+      "new_price": "48000"
+    }
+  ],
+  "quadro": [
+    {
+      "name": "can-am spyder",
+      "description": "info",
+      "link": "",
+      "image": "https://via.placeholder.com/300x200?text=Quad+1",
+      "articul": "0021",
+      "old_price": "60000",
+      "new_price": "58000"
+    },
+    {
+      "name": "polaris ranger",
+      "description": "info",
+      "link": "",
+      "image": "https://via.placeholder.com/300x200?text=Quad+2",
+      "articul": "0022",
+      "old_price": "65000",
+      "new_price": "62000"
+    },
+    {
+      "name": "yamaha rhino",
+      "description": "info",
+      "link": "",
+      "image": "https://via.placeholder.com/300x200?text=Quad+3",
+      "articul": "0023",
+      "old_price": "70000",
+      "new_price": "68000"
+    }
+  ],
+  "moto": [
+    {
+      "name": "suzuki gsx-r",
+      "description": "info",
+      "link": "",
+      "image": "https://via.placeholder.com/300x200?text=Moto+1",
+      "articul": "0031",
+      "old_price": "80000",
+      "new_price": "75000"
+    },
+    {
+      "name": "kawasaki ninja",
+      "description": "info",
+      "link": "",
+      "image": "https://via.placeholder.com/300x200?text=Moto+2",
+      "articul": "0032",
+      "old_price": "85000",
+      "new_price": "80000"
+    },
+    {
+      "name": "ducati panigale",
+      "description": "info",
+      "link": "",
+      "image": "https://via.placeholder.com/300x200?text=Moto+3",
+      "articul": "0033",
+      "old_price": "100000",
+      "new_price": "95000"
+    }
+  ]
+}
